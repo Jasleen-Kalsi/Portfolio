@@ -1,0 +1,52 @@
+---
+title: "North Carolina White-Tailed Deer Interactive Dashboard"
+description: "Deer Population and Wildlife Management"
+categories: [RStudio, R Shiny]
+Date: 2026-11-11
+---
+
+#### **Objective**
+
+This collaborative project investigates the relationship between land-use change and white-tailed deer observations across North Carolina using 2,891 iNaturalist records collected between 2010 and 2020.
+
+We developed an interactive R Shiny dashboard to examine temporal and spatial patterns in deer observations, housing development, and changes in vegetation coverage. Our findings could inform wildlife management, land conservation, and human-wildlife conflict mitigation strategies.
+
+#### **Technical Skills**
+
+-   R Shiny, R Markdown, and Interactive Dashboard development
+
+-   Linear regression and correlation analysis
+
+-   Two-way ANOVA and Tukey Test
+
+-   Git and GitHub
+
+#### Key Findings
+
+-   Changes in housing units and vegetation coverage exhibited a strong negative correlation (r = -0.926, p \< 0.001).
+
+-   Housing unit change explained approximately 85.7% of the variation in vegetation coverage change in the fitted model.
+
+-   Both housing development (p = 0.014) and observation period (p = 0.0026) were significantly associated with log-transformed deer observation counts.
+
+-   Differences in iNaturalist participation and sampling effort may influence observed temporal and spatial patterns.
+
+#### Individual Contributions
+
+I cleaned and filtered the iNaturalist deer observations to fit our observation period, created the vegetation and housing development change with deer observation count maps, and created and deployed the interactive dashboard to shinyapps.io.
+
+#### **Interactive Dashboard**
+
+::: column-page
+<iframe src="https://jasleen7.shinyapps.io/NC-White-Tailed-Deer-Dashboard/" style="width: 100%; height: 100vh; border: none;" title="NC White-Tailed Deer Interactive Dashboard">
+
+</iframe>
+:::
+
+[Open Interactive Dashboard](https://jasleen7.shinyapps.io/NC-White-Tailed-Deer-Dashboard/){.btn .btn-success target="_blank"}
+
+#### Project Collaborators
+
+Ruixin Yang, Sara Huang, Gina Givens, and Jasleen Kalsi.
+
+Duke University \| Fall 2026

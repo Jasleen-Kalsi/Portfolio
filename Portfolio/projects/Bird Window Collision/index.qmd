@@ -1,0 +1,40 @@
+---
+title: "Bird-Window Collisions at Temple University"
+description: "Investigating impacts of specific buildings"
+categories: [RStudio, Wildlife Conservation]
+Date: 2025-04-25
+---
+
+#### **Objective**
+
+This project illustrates the frequency of bird strikes occurring from 2020-2025 across Philadelphia, a breakdown of the species of birds found at different Philadelphia universities, and a recommendation for which buildings at Temple University would benefit from bird-safe glass. This analysis was done to support the bird-window collision prevention initiative, led by Jasleen Kalsi and Rachel Linhart, co-presidents of the Temple Ecological Club. Results from this study guided our volunteers on which buildings to search for collisions.
+
+#### Technical Skills
+
+-   Hexbin mapping
+
+-   Spatial buffer analysis
+
+-   Spatial Features (sf) package for mapping
+
+-   R Quarto
+
+#### Key Findings
+
+Gladfelter Hall had the highest number of reported bird-window collisions within a 50-foot buffer among the buildings examined, providing a priority location for bird-safe glass and increased monitoring. Differences in sampling effort may influence these results.
+
+The full report contains the complete analysis, figures, and discussion. [View Full Interactive Report](https://tup13036-collab.github.io/Temple-Bird-Collision-/Kalsi_S25_final_project_%20SUBMITTED.html){.btn .btn-success target="_blank"}
+
+#### **Key Figures**
+
+##### Map of Bird Strikes in Philadelphia
+
+![Map 1: Hexbin map showing the spatial distribution and density of bird strike observations recorded within Philadelphia. Each hexagon represents an area where observations were made, with lighter colors indicating higher concentrations of collisions.](hexbin.png)
+
+##### Bird Strikes Per Building On Temple University Campus
+
+![Map 2: This map displays the locations of buildings where bird collisions have occurred, with points representing bird strikes within a 50-foot buffer zone around select buildings on campus.](temple%20maps.png)
+
+Bird Strike Counts Per Temple University Building
+
+![Figure 1: Number of Bird Collisions Within a 50-Foot Buffer Around Select Buildings on Temple University’s Main Campus. This bar graph shows the total number of reported bird-window collisions that occurred within a 50-foot radius of specific campus buildings, highlighting which buildings experienced the highest strike counts.](download.png)

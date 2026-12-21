@@ -3,6 +3,7 @@ title: "Eastern Box Turtle Home Range Analysis"
 description: "Wildlife Movement In A Fragmented Landscape"
 image: Turtle Club.png
 categories: [GIS, Wildlife Conservation, Habitat Connectivity]
+Date: 2026-11-11
 ---
 
 #### **Project Description**
@@ -28,3 +29,5 @@ Because this data is sensitive, no code or exact locations will be shown.
 #### **Future Analysis**
 
 The next step is to create habitat suitability and hot spots maps for Four-Toed Salamanders using MaxEnt in GIS.
+
+Duke University \| Fall 2026
