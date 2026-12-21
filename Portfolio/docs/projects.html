@@ -78,9 +78,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-author','listing-image','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-title','listing-author','listing-image','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-author","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-title","listing-author","listing-image","listing-description","listing-categories"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -173,7 +173,7 @@ window.Quarto = {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(1)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Conservation">Conservation <span class="quarto-category-count">(1)</span></div><div class="category" data-category="GIS">GIS <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Habitat Connectivity">Habitat Connectivity <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Watershed Management">Watershed Management <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Wildlife Conservation">Wildlife Conservation <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -207,6 +207,9 @@ window.Quarto = {
      <select id="listing-listing-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-listing'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
        <option value="" disabled="" selected="" hidden="">Order By</option>
        <option value="index" data-direction="asc">Default</option>
+         <option value="listing-title" data-direction="asc">
+          Title
+        </option>
          <option value="listing-author" data-direction="asc">
           Author
         </option>
@@ -218,13 +221,62 @@ window.Quarto = {
     </div>
 </div>
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1797803825080">
+<div class="g-col-1" data-index="0" data-categories="GIS,Wildlife Conservation,Habitat Connectivity" data-listing-file-modified-sort="1797825360413" data-listing-reading-time-sort="2" data-listing-word-count-sort="273">
+<a href="./projects/BoxT/index.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./projects/BoxT/Turtle Club.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Eastern Box Turtle Home Range Analysis
+</h5>
+<div class="listing-categories">
+<div class="listing-category" onclick="window.quartoListingCategory('GIS'); return false;">
+GIS
+</div>
+<div class="listing-category" onclick="window.quartoListingCategory('Wildlife Conservation'); return false;">
+Wildlife Conservation
+</div>
+<div class="listing-category" onclick="window.quartoListingCategory('Habitat Connectivity'); return false;">
+Habitat Connectivity
+</div>
+</div>
+<div class="card-text listing-description">
+Wildlife Movement In A Fragmented Landscape
+</div>
+<div class="card-attribution card-text-small start">
+<div class="listing-author">
+
+</div>
+</div>
+</div>
+</div>
+</a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="GIS,Watershed Management,Conservation" data-listing-file-modified-sort="1797823595705" data-listing-reading-time-sort="1" data-listing-word-count-sort="197">
 <a href="./projects/Turtles/index.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
-<div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
+<p class="card-img-top">
+<img loading="lazy" src="./projects/Turtles/Layout5.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
 <div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Identifying Suitable Sites for Quahog Reintroduction
+</h5>
+<div class="listing-categories">
+<div class="listing-category" onclick="window.quartoListingCategory('GIS'); return false;">
+GIS
+</div>
+<div class="listing-category" onclick="window.quartoListingCategory('Watershed Management'); return false;">
+Watershed Management
+</div>
+<div class="listing-category" onclick="window.quartoListingCategory('Conservation'); return false;">
+Conservation
+</div>
+</div>
 <div class="card-text listing-description">
-
+Plum Island Estuary, MA
 </div>
 <div class="card-attribution card-text-small start">
 <div class="listing-author">

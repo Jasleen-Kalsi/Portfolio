@@ -2,4 +2,6 @@
 title: "About"
 ---
 
-About this site
+My name is Jasleen Kalsi, and I am a first-year Master of Environmental Management student at Duke University. At Duke, my concentrations are Terrestrial and Freshwater Ecosystems and Environmental Analytics and Modeling. I am passionate about wildlife conservation, and am currently the GIS team-lead for a Duke Bass Connections Project focusing on improving habitat connectivity for reptiles and amphibians in the research triangle of North Carolina. Before graduate school I received my BS in Biology at Temple University in Philadelphia, where I worked as a research assistant at the Ambler Field Station.
+
+I have done many projects using R Studio and ArcGIS Pro on wildlife conservation, and this portfolio features snippets of the work I have produced throughout my studies.

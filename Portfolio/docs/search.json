@@ -11,7 +11,7 @@
     "href": "projects.html",
     "title": "Project Portfolio",
     "section": "",
-    "text": "Order By\n       Default\n         \n          Author\n        \n     \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "Order By\n       Default\n         \n          Title\n        \n         \n          Author\n        \n     \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nEastern Box Turtle Home Range Analysis\n\n\n\nGIS\n\n\nWildlife Conservation\n\n\nHabitat Connectivity\n\n\n\nWildlife Movement In A Fragmented Landscape\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIdentifying Suitable Sites for Quahog Reintroduction\n\n\n\nGIS\n\n\nWatershed Management\n\n\nConservation\n\n\n\nPlum Island Estuary, MA\n\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html",
@@ -19,5 +19,19 @@
     "title": "Jasleen Kalsi Portfolio",
     "section": "",
     "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  },
+  {
+    "objectID": "projects/Turtles/index.html",
+    "href": "projects/Turtles/index.html",
+    "title": "Identifying Suitable Sites for Quahog Reintroduction",
+    "section": "",
+    "text": "Objective\nThis GIS project determined the suitability of 20 potential reintroduction sites for the Razorback Quahog in the Plum Island Estuary in Massachusetts. Habitat suitability was determined by analyzing four factors: salt marsh area around each site, stormwater runoff extent into the estuary, eutrophication risk, and LTER station distance from each site.\n\n\nSoftware & Tools\nArcGIS Pro and Modelbuilder\nFull report includes complete analysis and discussion, as well as ModelBuilder workflow.\nView Full Report (PDF)\n\n\nHabitat Suitability Map\n\n\n\nMap 1: Suitability of 20 Sites for Razorback Quahog Reintroduction in Plum Island Estuary. Fitness was determined by sites that met the requirements for salt marsh habitat, protection from runoff, and low risk of eutrophication.\n\n\n\n\nSalt Marsh Area Suitability Maps\n\n\n\nMap 2: Potential reintroduction sites that satisfy the &gt;5 hectare of salt marsh within a 500 meter radius of site requirement.\n\n\n\n\nStorm Surge Extent Map\n\n\n\nMap 3: Spatial extent of the storm discharge caused by the Nor’easter of 1997, demonstrating a ‘worst case scenario’ of runoff impacts in the Plum Island Estuary. Gage stations are labelled with their respective flow rates recorded during the historic rainfall event.\n\n\nEutrophication Risk Map\n\n\n\nMap 4:N:P ratio in the estuary (left-pane), and potential reintroduction sites likely to experience eutrophication (right-pane)."
+  },
+  {
+    "objectID": "projects/BoxT/index.html",
+    "href": "projects/BoxT/index.html",
+    "title": "Eastern Box Turtle Home Range Analysis",
+    "section": "",
+    "text": "Project Description\nDuke University’s Bass Connections: Connecting Amphibians and Reptiles: An Ecology + Rights Approach project, led by Dr. Nicolette Cagle. \nThis project aims to improve habitat connectivity for salamanders and eastern box turtles in Durham and Orange counties. As the GIS team lead, I intend to use geospatial analyses to identify priority areas for signage, fencing, or culverts to help wildlife safely navigate a fragmented landscape. Using radio telemetry, we can track individual turtle movement and graphically construct their home ranges, or the total area an individual traverses during its lifetime. This way, we can identify barriers to movement such as roads and highways, and establish improved connectivity.\n\n\nSoftware and Tools\nThe home range analysis was conducted in R Studio and mapped in ArcGIS Pro. 95% and 50% minimum convex polygons, or MCPS, were created to represent an individual’s home range using the adehabitatHR package.\nBecause this data is sensitive, no code or exact locations will be shown.\n\n\nHome Range Map\n\n\n\nIn the 95% MCP map, quite a few individuals were found along a major interstate. Some turtles were even found on the other side of the highway. The 50% MCP shows map shows that most turtles were not frequently found close to the highway\n\n\n\n\nHome Range Size and Variation\n\n\n\nHome range sizes for 95% MCPs ranged from 0.56 - 71.6 ha, and from 0.08 - 18.8 hectares for 50% MCPs. Average 95% MCP size for females was 16.06 ha, and 4.56 ha for males. Average 50% MCP size was 3.92 ha for females, and 0.84 ha for males.\n\n\n\n\nFuture Analysis\nThe next step is to create habitat suitability and hot spots maps for Four-Toed Salamanders using MaxEnt in GIS."
   }
 ]

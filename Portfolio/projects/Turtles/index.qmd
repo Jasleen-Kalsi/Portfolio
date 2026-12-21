@@ -1,0 +1,37 @@
+---
+title: "Identifying Suitable Sites for Quahog Reintroduction"
+description: "Plum Island Estuary, MA"
+image: Layout5.png
+categories: [GIS, Watershed Management, Conservation]
+resources:
+  - PIE_KALSI .pdf
+---
+
+#### Objective
+
+This GIS project determined the suitability of 20 potential reintroduction sites for the Razorback Quahog in the Plum Island Estuary in Massachusetts. Habitat suitability was determined by analyzing four factors: salt marsh area around each site, stormwater runoff extent into the estuary, eutrophication risk, and LTER station distance from each site.
+
+#### Software & Tools
+
+ArcGIS Pro and Modelbuilder
+
+Full report includes complete analysis and discussion, as well as ModelBuilder workflow. 
+
+[View Full Report (PDF)](PIE_KALSI%20.pdf){.btn .btn-success}
+
+#### Habitat Suitability Map
+
+![Map 1: Suitability of 20 Sites for Razorback Quahog Reintroduction in Plum Island Estuary. Fitness was determined by sites that met the requirements for salt marsh habitat, protection from runoff, and low risk of eutrophication.](Layout5.png)
+
+#### Salt Marsh Area Suitability Maps
+
+![Map 2: Potential reintroduction sites that satisfy the \>5 hectare of salt marsh within a 500 meter radius of site requirement.](Marshwlabel.png)
+
+#### Storm Surge Extent Map
+
+![Map 3: Spatial extent of the storm discharge caused by the Nor’easter of 1997, demonstrating a ‘worst case scenario’ of runoff impacts in the Plum Island Estuary. Gage stations are labelled with their respective flow rates recorded during the historic rainfall event.](stormsurgeonly.png)
+
+**Eutrophication Risk Map**
+
+![Map 4:N:P ratio in the estuary (left-pane), and potential reintroduction sites likely to experience eutrophication (right-pane).](Eutroph.png)
+

@@ -1,0 +1,30 @@
+---
+title: "Eastern Box Turtle Home Range Analysis"
+description: "Wildlife Movement In A Fragmented Landscape"
+image: Turtle Club.png
+categories: [GIS, Wildlife Conservation, Habitat Connectivity]
+---
+
+#### **Project Description**
+
+Duke University's Bass Connections: **Connecting Amphibians and Reptiles: An Ecology + Rights Approach** [project](https://bassconnections.duke.edu/project/connecting-amphibians-and-reptiles-ecology-rights-approach-2026-2027/ "https://bassconnections.duke.edu/project/connecting-amphibians-and-reptiles-ecology-rights-approach-2026-2027/"), led by Dr. Nicolette Cagle. 
+
+This project aims to improve habitat connectivity for salamanders and eastern box turtles in Durham and Orange counties. As the GIS team lead, I intend to use geospatial analyses to identify priority areas for signage, fencing, or culverts to help wildlife safely navigate a fragmented landscape. Using radio telemetry, we can track individual turtle movement and graphically construct their home ranges, or the total area an individual traverses during its lifetime. This way, we can identify barriers to movement such as roads and highways, and establish improved connectivity.
+
+#### **Software and Tools**
+
+The home range analysis was conducted in R Studio and mapped in ArcGIS Pro. 95% and 50% minimum convex polygons, or MCPS, were created to represent an individual's home range using the adehabitatHR package.
+
+Because this data is sensitive, no code or exact locations will be shown.
+
+#### **Home Range Map**
+
+![In the 95% MCP map, quite a few individuals were found along a major interstate. Some turtles were even found on the other side of the highway. The 50% MCP shows map shows that most turtles were not frequently found close to the highway](home_ranges.png)
+
+#### **Home Range Size and Variation**
+
+![Home range sizes for 95% MCPs ranged from 0.56 - 71.6 ha, and from 0.08 - 18.8 hectares for 50% MCPs. Average 95% MCP size for females was 16.06 ha, and 4.56 ha for males. Average 50% MCP size was 3.92 ha for females, and 0.84 ha for males.](Rplot25.png)
+
+#### **Future Analysis**
+
+The next step is to create habitat suitability and hot spots maps for Four-Toed Salamanders using MaxEnt in GIS.
