@@ -1,5 +1,5 @@
 ---
-title: "Project Portfolio"
+title: "GIS and R Project Portfolio"
 listing:
   contents: "projects/*/index.qmd"
   type: grid

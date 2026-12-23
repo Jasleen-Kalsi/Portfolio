@@ -2,7 +2,7 @@
 title: "Eastern Box Turtle Home Range Analysis"
 description: "Wildlife Movement In A Fragmented Landscape"
 image: Turtle Club.png
-categories: [GIS, Wildlife Conservation, Habitat Connectivity]
+categories: [GIS, Conservation, RStudio]
 Date: 2026-11-11
 ---
 

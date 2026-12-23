@@ -12,7 +12,7 @@ website:
       - href: about.qmd
         text: About me
       - href: projects.qmd
-        text: Projects
+        text: GIS and R Projects
 
 format:
   html:

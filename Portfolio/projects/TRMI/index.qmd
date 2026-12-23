@@ -1,0 +1,34 @@
+---
+title: "Topographical Relative Moisture Index (TRMI) of Grandfather Mountain"
+description: "Understanding where moisture accumulates"
+categories: [GIS, Conservation]
+Date: 2026-11-15
+resources:
+  -TRMI%20Lab%20Report.pdf
+---
+
+#### **Objective**
+
+This GIS project focused on constructing a topographic relative moisture index (TRMI) of Grandfather Mountain, North Carolina, to understand where moisture accumulates. The variables used to construct this index were slope aspect, slope steepness, slope configuration, and relative slope position ranking. This analysis can help us understand where certain species that prefer damp areas may be found.
+
+#### Software and Tools Used
+
+ArcGIS Pro and Modelbuilder
+
+Full report includes complete analysis and discussion, as well as ModelBuilder workflow.
+
+[View Full Report (PDF)](TRMI%20Lab%20Report.pdf){.btn .btn-success}
+
+#### **Key Findings**
+
+Grandfather Mountain experiences a medium amount of wetness. The histogram showing the skew of TRMI values demonstrates a bell curve around the mean of 26.4, from a range of 0-60, with 0 being dry and 60 being wet.
+
+#### Key Figures
+
+![Map 1: TRMI moisture index of the Grandfather Mountain region, with the Blue Ridge Parkway and streams overlaid. Dry areas are pictured in red, and moist areas are pictured in green.](trmi.png)
+
+![Map 2: Slope steepness, configuration, aspect, and relative position of Grandfather Mountain. All maps contain the Blue Ridge Parkway and streams overlaid.](trmi2.png)
+
+![Figure 1: Histogram of TRMI Index representing the distribution of the wetness of Grandfather Mountain.](histo.png)
+
+Duke University \| Fall 2026

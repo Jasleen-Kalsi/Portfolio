@@ -1,5 +1,6 @@
 ---
 title: "North Carolina White-Tailed Deer Interactive Dashboard"
+image: IMG_1202.jpeg
 description: "Deer Population and Wildlife Management"
 categories: [RStudio, R Shiny]
 Date: 2026-11-11
@@ -21,7 +22,7 @@ We developed an interactive R Shiny dashboard to examine temporal and spatial pa
 
 -   Git and GitHub
 
-#### Key Findings
+#### **Key Findings**
 
 -   Changes in housing units and vegetation coverage exhibited a strong negative correlation (r = -0.926, p \< 0.001).
 
@@ -31,7 +32,7 @@ We developed an interactive R Shiny dashboard to examine temporal and spatial pa
 
 -   Differences in iNaturalist participation and sampling effort may influence observed temporal and spatial patterns.
 
-#### Individual Contributions
+#### **Individual Contributions**
 
 I cleaned and filtered the iNaturalist deer observations to fit our observation period, created the vegetation and housing development change with deer observation count maps, and created and deployed the interactive dashboard to shinyapps.io.
 
@@ -45,7 +46,7 @@ I cleaned and filtered the iNaturalist deer observations to fit our observation 
 
 [Open Interactive Dashboard](https://jasleen7.shinyapps.io/NC-White-Tailed-Deer-Dashboard/){.btn .btn-success target="_blank"}
 
-#### Project Collaborators
+#### **Project Collaborators**
 
 Ruixin Yang, Sara Huang, Gina Givens, and Jasleen Kalsi.
 

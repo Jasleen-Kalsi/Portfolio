@@ -1,7 +1,7 @@
 ---
 title: "Identifying Suitable Sites for Quahog Reintroduction"
 description: "Plum Island Estuary, MA"
-image: Layout5.png
+image: IMG_2583.jpeg
 categories: [GIS, Watershed Management, Conservation]
 Date: 2026-09-12
 resources:
@@ -10,11 +10,21 @@ resources:
 
 #### **Objective**
 
-This GIS project determined the suitability of 20 potential reintroduction sites for the Razorback Quahog in the Plum Island Estuary in Massachusetts. Habitat suitability was determined by analyzing four factors: salt marsh area around each site, stormwater runoff extent into the estuary, eutrophication risk, and LTER station distance from each site.
+This GIS project determined the suitability of 20 potential reintroduction sites for the Razorback Quahog in the Plum Island Estuary in Massachusetts. Habitat suitability was determined by analyzing four factors: salt marsh area around each site, stormwater runoff extent into the estuary, eutrophication risk, and LTER station distance from each site. A feature class was created that assigns the suitability for each potential reintroduction site based off of the habitat requirements met.
 
 #### **Software & Tools**
 
-ArcGIS Pro and Modelbuilder
+-   ArcGIS Pro and ModelBuilder
+
+-   Buffer Analysis
+
+-   Distance Accumulation Tool
+
+-   IDW Interpolation
+
+-   Near Tool
+
+-   Feature Class Creation
 
 Full report includes complete analysis and discussion, as well as ModelBuilder workflow.
 

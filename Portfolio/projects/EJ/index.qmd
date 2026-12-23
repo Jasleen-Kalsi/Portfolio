@@ -1,0 +1,36 @@
+---
+title: "Barriers to Green Spaces for Low-Income Residents in Durham, NC"
+description: "Determining ease of access"
+categories: [GIS, Environmental Justice]
+Date: 2025-11-04
+---
+
+#### **Objective**
+
+This project aimed to identify the easiest routes for Durham residents to reach their local parks. Using least-cost path analysis, the barriers that low-income households may face when trying to access green spaces were assigned a difficulty ranking. These include walking through areas with high incidents of crime, private properties, and interstates or highways without pedestrian bridges.
+
+#### **Software & Tools**
+
+-   ArcGIS Pro and ModelBuilder
+
+-   Optimal Paths as Line Tool
+
+-   Weighted Cost Analysis For Barriers
+
+Full report includes complete analysis and discussion, as well as ModelBuilder workflow.
+
+[View Full Report (PDF)](EJ%20Analysis.pdf){.btn .btn-success}
+
+#### **Key Findings**
+
+For city planners, households with medium to high distance to parks should be considered when implementing walkways for pedestrians. To lower the social barriers to park access, areas with high crime should have increased law enforcement and monitoring.
+
+#### **Key Figures**
+
+![Map 1: Optimal paths for low-income residents to get to local parks, and weighted distances from parks.](barriers.png)
+
+![Map 2: Crime incident weightings](crime.png)
+
+![Map 3: Weighted Road Types](roadspng.png)
+
+Duke University \| Fall 2026

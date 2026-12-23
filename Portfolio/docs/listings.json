@@ -2,10 +2,12 @@
   {
     "listing": "/projects.html",
     "items": [
+      "/projects/EJ/index.html",
       "/projects/Bird Window Collision/index.html",
       "/projects/BoxT/index.html",
       "/projects/Turtles/index.html",
-      "/projects/Deer/index.html"
+      "/projects/Deer/index.html",
+      "/projects/TRMI/index.html"
     ]
   }
 ]
