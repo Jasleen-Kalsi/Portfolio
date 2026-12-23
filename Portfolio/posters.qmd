@@ -4,7 +4,5 @@ listing:
   contents: "posters/*/index.qmd"
   type: grid
   grid-columns: 2
-  categories: true
-  filter-ui: true
-  sort-ui: true
+  categories: false
 ---

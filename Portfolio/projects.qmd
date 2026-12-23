@@ -5,6 +5,4 @@ listing:
   type: grid
   grid-columns: 3
   categories: true
-  filter-ui: true
-  sort-ui: true
 ---
