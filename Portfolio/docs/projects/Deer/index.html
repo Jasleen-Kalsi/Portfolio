@@ -101,6 +101,14 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../../projects.html"> 
 <span class="menu-text">GIS and R Projects</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../posters.html"> 
+<span class="menu-text">Research Posters</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../photography.html"> 
+<span class="menu-text">Nature Photography</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -161,7 +169,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 <section id="key-findings" class="level4">
-<h4 class="anchored" data-anchor-id="key-findings">Key Findings</h4>
+<h4 class="anchored" data-anchor-id="key-findings"><strong>Key Findings</strong></h4>
 <ul>
 <li><p>Changes in housing units and vegetation coverage exhibited a strong negative correlation (r = -0.926, p &lt; 0.001).</p></li>
 <li><p>Housing unit change explained approximately 85.7% of the variation in vegetation coverage change in the fitted model.</p></li>
@@ -170,7 +178,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 <section id="individual-contributions" class="level4">
-<h4 class="anchored" data-anchor-id="individual-contributions">Individual Contributions</h4>
+<h4 class="anchored" data-anchor-id="individual-contributions"><strong>Individual Contributions</strong></h4>
 <p>I cleaned and filtered the iNaturalist deer observations to fit our observation period, created the vegetation and housing development change with deer observation count maps, and created and deployed the interactive dashboard to shinyapps.io.</p>
 </section>
 <section id="interactive-dashboard" class="level4 page-columns page-full">
@@ -182,7 +190,7 @@ ul.task-list li input[type="checkbox"] {
 <p><a href="https://jasleen7.shinyapps.io/NC-White-Tailed-Deer-Dashboard/" class="btn btn-success" target="_blank">Open Interactive Dashboard</a></p>
 </section>
 <section id="project-collaborators" class="level4">
-<h4 class="anchored" data-anchor-id="project-collaborators">Project Collaborators</h4>
+<h4 class="anchored" data-anchor-id="project-collaborators"><strong>Project Collaborators</strong></h4>
 <p>Ruixin Yang, Sara Huang, Gina Givens, and Jasleen Kalsi.</p>
 <p>Duke University | Fall 2026</p>
 
@@ -282,7 +290,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
     var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
     var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp('/' + window.location.host + '/');
+      var filterRegex = new RegExp("https:\/\/Jasleen-Kalsi\.github\.io\/Portfolio\/");
     var isInternal = (href) => {
         return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }

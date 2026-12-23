@@ -1,8 +1,11 @@
 ---
 title: "Barriers to Green Spaces for Low-Income Residents in Durham, NC"
+image: IMG_1752.jpeg
 description: "Determining ease of access"
 categories: [GIS, Environmental Justice]
 Date: 2025-11-04
+resources: 
+  - EJ Analysis.pdf
 ---
 
 #### **Objective**

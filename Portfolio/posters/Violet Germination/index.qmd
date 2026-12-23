@@ -1,0 +1,20 @@
+---
+title: "Simulating Biocrust Functions to Enhance Germination Success Of The Arrowleaf Violet"
+description: "Supporting the reintroduction of the prarie specialist Eastern Regal Fritially butterfly."
+---
+
+#### Research Overview
+
+*Viola sagittata*, or arrowleaf violet, is a native prairie violet in decline due to habitat loss, alongside its specialist pollinator, the Eastern Regal Fritillary butterfly, now restricted to Fort Indiantown Gap, PA. The presence of moss-forming biocrusts has been associated with an increase in violet abundance and distribution due to their functional ability to retain water during intense rainfalls and dry faster during dry periods. A controlled greenhouse experiment was conducted to test whether adding a layer of sphagnum moss on top of Arrowleaf Violet seeds will improve germination success despite soil media.
+
+#### Research Poster
+
+![](2025_Poster_Violets.png){fig-align="center" width="100%"}
+
+#### **Presentation Details**
+
+-   Institution: Temple University
+-   Research Lab: Sewall Lab
+-   Symposiums: Temple University College of Science and Technology Undergraduate Research Symposium and Ambler Field Station Summer Symposium (2025).
+-   Authors: **Jasleen Kalsi**, Chris LeClair, Clayton Traylor, Dr. Brent Sewall
+-   Funding: College of Science and Technology Summer Undergraduate Research Grant (CST-SURE)

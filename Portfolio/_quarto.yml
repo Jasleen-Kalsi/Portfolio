@@ -13,6 +13,10 @@ website:
         text: About me
       - href: projects.qmd
         text: GIS and R Projects
+      - href: posters.qmd
+        text: Research Posters
+      - href: photography.qmd
+        text: Nature Photography
 
 format:
   html:

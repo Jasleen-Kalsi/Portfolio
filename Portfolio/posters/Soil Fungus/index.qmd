@@ -1,0 +1,20 @@
+---
+title: "Soil Fungal Diversity Within An Old Growth Forest"
+description: "Comparing abundance and richness of soil fungal genera between undisturbed and wind-throw disturbed forests."
+---
+
+#### **Research Overview**
+
+Soil fungi are critical to nutrient cycling and storage of carbon and nitrogen in forests because they can decompose organic matter and prevent pathogens from infecting trees. One type of soil fungi called mycorrhizae, which aids plant growth, may be a good predictor of overall soil fungal diversity of certain woody plants. To test this, the techniques of field sampling, serial dilution, and plating were used in a wind disturbed forest and a non-wind disturbed forest. It is important to understand how soil fungal diversity differs in a disturbed vs. undisturbed ecosystem because soil fungi are critical to plant resilience, establishment, and disease following a wind-driven disturbance.​
+
+#### **Poster**
+
+![](Jasleen_research_poster.png){fig-align="center" width="100%"}
+
+#### **Presentation Details**
+
+-   Institution: Temple University
+-   Research Lab: Sewall Lab
+-   Symposiums: Temple University College of Science and Technology Undergraduate Research Symposium, Frances A. Velay Fellowship & Louis Stokes AMP Fellowship Symposium, and Ambler Field Station Summer Symposium (2024).
+-   Authors: **Jasleen Kalsi**, Katie Stevenson, Dr. Mariana Bonfim, Dr. Brent Sewell, Mary Cortese, Ian Stonefield
+-   Funding: Frances Velay Fellowship

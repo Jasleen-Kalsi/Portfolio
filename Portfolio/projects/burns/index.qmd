@@ -1,0 +1,51 @@
+---
+title: "Burn Frequency Effects on Arrowleaf Violet and Grass Populations"
+image: IMG_5887.JPG
+description: "Fire Disturbance Maintains Tallgrass Prairie Butterfly Habitat"
+categories: [RStudio, Conservation, Restoration Ecology]
+Date: 2025-04-28
+resources: 
+  - Example Manuscript(5).pdf
+---
+
+#### **Objective**
+
+While I worked as a research assistant in the Sewall Lab, I conducted an independent study on the Eastern Regal Fritillary (*Argynnis idalia idalia*), a tallgrass prairie specialist butterfly whose remaining population is restricted to Fort Indiantown Gap National Guard Training Center (FIG-NGTC) in south-central Pennsylvania. Its primary larval host plant, the Arrowleaf Violet (*Viola sagittata*), depends on fire and disturbance created by prescribed burns and military activities.
+
+The objectives of this study were to examine how burn frequency influences Arrowleaf violet populations and warm-season and cool-season grass cover, and to determine how grass cover affects violet abundance over time. Understanding these relationships is critical for maintaining suitable habitat for regals and supporting future reintroduction efforts.
+
+#### **Research Question**
+
+How does burn frequency influence temporal changes in Arrowleaf violet abundance and the percent cover of warm-season and cool-season grasses?
+
+#### **Methods Overview**
+
+This study utilized long-term vegetation monitoring data collected between 2004 and 2015, encompassing 265 sampling plots across five research sites and 995 vegetation surveys.
+
+Linear mixed models (GLMMs), using the glmmTMB package, were used to look at the relationships between burn frequency and vegetation populations.
+
+To evaluate the effects of long-term fires on violet abundance and warm-season grass percent cover in the final sampling year, quadratic regression models were fitted.
+
+#### **Main Findings**
+
+This study concluded that prescribed fires at FIG-NGTC were associated with increases in Arrowleaf violet abundance and warm-season grass cover, while having little effect on cool-season grasses. Further research is needed to determine optimal burn frequencies.
+
+[View Manuscript](Example%20Manuscript%20(5).pd){.btn .btn-success}
+
+#### **Figures**
+
+::: {layout-ncol="2"}
+![Figure 1: Change in violet abundance in relation to the number burns between sampling periods Each point represents a plot from one sampling period (2004-2007, 2007-2011/12, 2011/12-2015) and the red line is the mean (±SE) prediction. The horizontal, dashed black line at x = 0 shows the cut-off between positive and negative population response.](fig1.png)
+
+![Figure 2: Change in violet abundance in relation to the number of burns between sampling periods. Each point represents a plot from one sampling period (2004-2007, 2007-2011/12, 2011/12-2015) and the red line is the mean (±SE) prediction. The horizontal, dashed black line at x = 0 shows the cut-off between positive and negative population response.](Fig%202.png)
+
+![Figure 3. Violet abundance in 2015 relative to the number of burns that occurred in each plot across sampling years. Each point represents a plot, and the blue line shows the fitted quadratic regression with standard error (±SE).](Fig%203.png)
+
+![Figure 4. Warm-season grass cover relative to the number of burns that occurred in each plot across sampling years. Each point represents a plot, and the blue line shows the fitted quadratic regression with standard error (±SE).](Fig%204.png)
+:::
+
+#### **Research Collaborators**
+
+Jasleen K. Kalsi, Clayton R. Traylor, Gabriela Cano, George C. Adamidis, Mark T. Swartz, Matthew A. Banks, and Brent J. Sewall.
+
+Sewall Lab \| Temple University

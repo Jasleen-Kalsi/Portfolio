@@ -1,0 +1,33 @@
+---
+title: "Water Quality Monitoring of Falls Lake Watershed"
+image: IMG_2590.jpeg
+description: "Investigating superfund site locations in relation to water monitoring stations"
+categories: [GIS, Watershed Management]
+Date: 2025-04-10
+---
+
+#### **Objective**
+
+This project determined areas of potential water quality monitoring through mapping gauge, benthic, and AWQS monitoring stations in proximity (2&5 kilometers) to hazardous waste sites in Falls Lake, North Carolina. Waste sites 71, 72, 136, and 139 were digitized from PNG images to polygons.
+
+#### Software and Tools Used
+
+-   ArcGIS Pro
+
+-   Digitizing PNG Images
+
+-   Georeferencing and manual tracing
+
+-   Near Tool
+
+#### **Key Findings**
+
+A total of 24 water monitoring stations were found within 2 & 5 kilometers from hazardous waste sites. Analysis of runoff pathways and flow direction would determine which superfunds should receive increased monitoring or cleanup.
+
+#### Maps
+
+![Map 1: Visualization of monitoring stations and sites within a 2-kilometer distance of hazardous waste sites. Callouts feature potential water quality monitoring near superfund sites.](2km.png)
+
+![Map 2: Visualization of monitoring stations and sites within a 5-kilometer distance of hazardous waste sites.](superfund2.png)
+
+Duke University \| Fall 2026

@@ -1,5 +1,6 @@
 ---
 title: "Topographical Relative Moisture Index (TRMI) of Grandfather Mountain"
+image: IMG_2330.jpeg
 description: "Understanding where moisture accumulates"
 categories: [GIS, Conservation]
 Date: 2026-11-15
