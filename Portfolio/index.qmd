@@ -1,6 +1,17 @@
 ---
-title: "Jasleen Kalsi Portfolio"
+title: "Welcome To Jasleen Kalsi's Website"
+grid:
+      sidebar-width: 0px
+      body-width: 1200px
+      margin-width: 0px
+      gutter-width: 0rem
 ---
+
+```{=html}
+  <div class="container-full col-md-12">
+      <img src="photography/redfox.JPG" class="center-block img_banner img-responsive portfolio-box">
+  </div>
+```
 
 This is a Quarto website.
 

@@ -1,0 +1,24 @@
+---
+title: "HTML examples"
+lightbox: auto
+easycarousel:
+  gap: "1rem"
+---
+
+## Image carousel
+
+The simplest possible syntax, a fenced block of markdown images. Slides can be dragged with the mouse or swiped on touch screens:
+
+```carousel
+![First plot](../img/IMG_1159.jpeg)
+![Second plot](../img/IMG_1158.jpeg)
+![Third plot](../img/IMG_2600.jpeg)
+```
+
+### Birds
+
+``` carousel
+![First plot](img/IMG_1159.jpeg)
+![Second plot](img/IMG_1158.jpeg)
+![Third plot](img/IMG_2600.jpeg)
+```

@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Jasleen Kalsi Portfolio</title>
+<title>Welcome To Jasleen Kalsi’s Website – Jasleen Kalsi Portfolio</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -125,7 +125,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Jasleen Kalsi Portfolio</h1>
+<h1 class="title">Welcome To Jasleen Kalsi’s Website</h1>
 </div>
 
 
@@ -142,6 +142,9 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+  <div class="container-full col-md-12">
+      <img src="photography/redfox.JPG" class="center-block img_banner img-responsive portfolio-box">
+  </div>
 <p>This is a Quarto website.</p>
 <p>To learn more about Quarto websites visit <a href="https://quarto.org/docs/websites" class="uri">https://quarto.org/docs/websites</a>.</p>
 
@@ -240,7 +243,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
     var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
     var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp("https:\/\/Jasleen-Kalsi\.github\.io\/Portfolio\/");
+      var filterRegex = new RegExp('/' + window.location.host + '/');
     var isInternal = (href) => {
         return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }

@@ -18,7 +18,7 @@
     "href": "projects.html",
     "title": "GIS and R Project Portfolio",
     "section": "",
-    "text": "Order By\n       Default\n         \n          Title\n        \n         \n          Author\n        \n     \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nBarriers to Green Spaces for Low-Income Residents in Durham, NC\n\n\n\nGIS\n\n\nEnvironmental Justice\n\n\n\nDetermining ease of access\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBird-Window Collisions at Temple University\n\n\n\nRStudio\n\n\nConservation\n\n\n\nInvestigating collision numbers caused by buildings\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBurn Frequency Effects on Arrowleaf Violet and Grass Populations\n\n\n\nRStudio\n\n\nConservation\n\n\nRestoration Ecology\n\n\n\nFire Disturbance Maintains Tallgrass Prairie Butterfly Habitat\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nEastern Box Turtle Home Range Analysis\n\n\n\nGIS\n\n\nConservation\n\n\nRStudio\n\n\n\nWildlife Movement In A Fragmented Landscape\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIdentifying Suitable Sites for Quahog Reintroduction\n\n\n\nGIS\n\n\nWatershed Management\n\n\nConservation\n\n\n\nPlum Island Estuary, MA\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNorth Carolina White-Tailed Deer Interactive Dashboard\n\n\n\nRStudio\n\n\nR Shiny\n\n\n\nDeer Population and Wildlife Management\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTopographical Relative Moisture Index (TRMI) of Grandfather Mountain\n\n\n\nGIS\n\n\nConservation\n\n\n\nUnderstanding where moisture accumulates\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWater Quality Monitoring of Falls Lake Watershed\n\n\n\nGIS\n\n\nWatershed Management\n\n\n\nInvestigating superfund site locations in relation to water monitoring stations\n\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "Barriers to Green Spaces for Low-Income Residents in Durham, NC\n\n\n\nGIS\n\n\nEnvironmental Justice\n\n\n\nDetermining ease of access\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBird-Window Collisions at Temple University\n\n\n\nRStudio\n\n\nConservation\n\n\n\nInvestigating collision numbers caused by buildings\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBurn Frequency Effects on Arrowleaf Violet and Grass Populations\n\n\n\nRStudio\n\n\nConservation\n\n\nRestoration Ecology\n\n\n\nFire Disturbance Maintains Tallgrass Prairie Butterfly Habitat\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nEastern Box Turtle Home Range Analysis\n\n\n\nGIS\n\n\nConservation\n\n\nRStudio\n\n\n\nWildlife Movement In A Fragmented Landscape\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIdentifying Suitable Sites for Quahog Reintroduction\n\n\n\nGIS\n\n\nWatershed Management\n\n\nConservation\n\n\n\nPlum Island Estuary, MA\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNorth Carolina White-Tailed Deer Interactive Dashboard\n\n\n\nRStudio\n\n\nR Shiny\n\n\n\nDeer Population and Wildlife Management\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTopographical Relative Moisture Index (TRMI) of Grandfather Mountain\n\n\n\nGIS\n\n\nConservation\n\n\n\nUnderstanding where moisture accumulates\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWater Quality Monitoring of Falls Lake Watershed\n\n\n\nGIS\n\n\nWatershed Management\n\n\n\nInvestigating superfund site locations in relation to water monitoring stations\n\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "projects/Superfund/index.html",
@@ -79,7 +79,7 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Jasleen Kalsi Portfolio",
+    "title": "Welcome To Jasleen Kalsi’s Website",
     "section": "",
     "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
   },
@@ -93,8 +93,36 @@
   {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "About",
+    "title": "Bio",
     "section": "",
     "text": "My name is Jasleen Kalsi, and I am a first-year Master of Environmental Management student at Duke University. My concentrations are Terrestrial and Freshwater Ecosystems and Environmental Analytics and Modeling. I am passionate about wildlife conservation, and am currently the GIS team-lead for a Duke Bass Connections Project focusing on improving habitat connectivity for reptiles and amphibians in the research triangle of North Carolina. Before graduate school I received my BS in Biology at Temple University in Philadelphia, where I worked as a research assistant at the Ambler Field Station.\nI have completed many projects using RStudio and ArcGIS Pro in wildlife conservation and related areas. This portfolio features snippets of my work from my studies and includes links to full reports I have completed."
+  },
+  {
+    "objectID": "photography/birds/birds.html",
+    "href": "photography/birds/birds.html",
+    "title": "HTML examples",
+    "section": "",
+    "text": "The simplest possible syntax, a fenced block of markdown images. Slides can be dragged with the mouse or swiped on touch screens:\n![First plot](../img/IMG_1159.jpeg)\n![Second plot](../img/IMG_1158.jpeg)\n![Third plot](../img/IMG_2600.jpeg)\n\n\n![First plot](img/IMG_1159.jpeg)\n![Second plot](img/IMG_1158.jpeg)\n![Third plot](img/IMG_2600.jpeg)"
+  },
+  {
+    "objectID": "photography/birds/birds.html#image-carousel",
+    "href": "photography/birds/birds.html#image-carousel",
+    "title": "HTML examples",
+    "section": "",
+    "text": "The simplest possible syntax, a fenced block of markdown images. Slides can be dragged with the mouse or swiped on touch screens:\n![First plot](../img/IMG_1159.jpeg)\n![Second plot](../img/IMG_1158.jpeg)\n![Third plot](../img/IMG_2600.jpeg)\n\n\n![First plot](img/IMG_1159.jpeg)\n![Second plot](img/IMG_1158.jpeg)\n![Third plot](img/IMG_2600.jpeg)"
+  },
+  {
+    "objectID": "photography.html",
+    "href": "photography.html",
+    "title": "Nature Photography",
+    "section": "",
+    "text": "Birds\n\n\n  \n\n    \n      \n      Hoodini the Great Horned Owl - Cedar Run Wildlife Refuge, NJ\n    \n\n    \n      \n      Luna the Barred Owl - Cedar Run Wildlife Refuge, NJ\n    \n\n    \n      \n      One-Footed Sandpiper Tracks - Jordan Lake, NC\n     \n    \n    \n      \n      Red Cardinal - NJ\n    \n    \n    \n      \n      Clementine the Red Morph Eastern Screech Owl - Cedar Run Wildlife Refuge, NJ\n    \n    \n    \n      \n      Blue Jay Coloration - NJ\n    \n    \n    \n      \n      Nazar the Grey Morph Eastern Screen Owl - Cedar Run Wildlife Refuge, NJ\n    \n\n  \n\n  \n    \n  \n\n  \n    \n  \n\n\n\n\nReptiles and Amphibians\n\n       \n  \n       \n       \n        \n        Green Frog - Ambler, PA\n       \n \n  \n       \n        \n        Black Rat Snakes Mating - Temple Forest Observatory, PA\n       \n \n  \n       \n        \n        American Crocodile - Louisiana\n       \n\n  \n       \n        \n        Red-Eared Slider - NJ\n       \n\n  \n       \n        \n        Turtle Tracks - Jordan Lake, NC\n       \n       \n       \n        \n        Eastern Box Turtle - Duke University, NC\n       \n      \n       \n        \n        Arthur the King Snake - Cedar Run Wildlife Refuge, NJ\n       \n       \n       \n        \n        Northern Pine Snake - NJ\n       \n       \n       \n        \n        American Crocodile Skull - Louisiana\n       \n       \n  \n  \n  \n    \n                   \n               \n  \n    \n                         \n             \n\n\n\nMammals\n\n       \n  \n       \n       \n        \n        Red Fox - NJ\n       \n\n\n       \n        \n        River Otter Track - Jordan Lake, NC\n       \n        \n        \n       \n        \n        Gus the Raccoon - Cedar Run Wildlife Refuge, NJ\n       \n       \n       \n       \n        \n        Mink Tracks - Jordan Lake, NC\n       \n      \n      \n       \n        \n        Red Fox - NJ\n       \n\n\n       \n        \n        Grey Wolf - Lakota Wolf Preserve, NJ\n       \n        \n        \n       \n        \n        Grey Fox Tracks - Jordan Lake, NC\n       \n\n  \n  \n  \n    \n                   \n               \n  \n    \n                         \n             \n\n\n\nBugs, Plants, and Landscapes"
+  },
+  {
+    "objectID": "about.html#bio",
+    "href": "about.html#bio",
+    "title": "About",
+    "section": "Bio",
+    "text": "Bio\n\n\n\n\n\n\n\n\nMy name is Jasleen Kalsi, and I am a first-year Master of Environmental Management student at Duke University. My concentrations are Terrestrial and Freshwater Ecosystems and Environmental Analytics and Modeling. I am passionate about wildlife conservation, and am currently the GIS team-lead for a Duke Bass Connections Project focusing on improving habitat connectivity for reptiles and amphibians in the research triangle of North Carolina. Before graduate school I received my BS in Biology at Temple University in Philadelphia, where I worked as a research assistant at the Ambler Field Station.\nI have completed many projects using RStudio and ArcGIS Pro in wildlife conservation and related areas. This portfolio features snippets of my work from my studies and includes links to full reports I have completed.\nSome other text that should be below the first paragraph."
   }
 ]
