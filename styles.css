@@ -1,19 +1,104 @@
 /* css styles */
 
-.img_banner{
-  min-height : 100%;
-  min-width : 100%;
-  background-size:100% 100%;
-  overflow-y: hidden;
-  overflow-x: hidden;
-  -webkit-background-size: cover;
-  -moz-background-size: cover;
-  -o-background-size: cover;
-  background-size: cover;
-  margin: 0;
-  margin-left: -15px;
-  margin-right: -15px;
-  width: calc(100% + 30px)
+/* Homepage banner */
+
+.home-banner {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  margin-bottom: 35px;
+}
+
+.home-banner img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Text over banner */
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  text-align: center;
+  color: white;
+  background: rgba(20, 45, 30, 0.65);
+  padding: 25px;
+  border-radius: 5px;
+}
+
+.banner-text h1 {
+  font-size: 48px;
+  color: white;
+  border: none;
+}
+
+.banner-text p {
+  font-size: 18px;
+  margin: 8px 0;
+}
+
+
+/* Space between homepage columns */
+
+.columns {
+  gap: 20px;
+}
+
+.columns > .column {
+  min-width: 0;
+  flex-shrink: 1;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+  .home-banner img {
+    height: 350px;
+  }
+
+  .banner-text h1 {
+    font-size: 30px;
+  }
+
+  .banner-text p {
+    font-size: 15px;
+  }
+
+  .columns {
+    flex-wrap: wrap;
+  }
+
+  .columns > .column {
+    width: 100% !important;
+  }
+}
+
+#featured .quarto-grid-item {
+  border: 1px solid #dce3d8;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#featured .quarto-grid-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+#featured .card-title {
+  color: #294B3A;
+  font-weight: bold;
+}
+
+#featured .card-img-top {
+  height: 220px;
+  object-fit: cover;
 }
 .carousel-item img {
   width: 100%;
@@ -35,6 +120,7 @@
   width: 45px;
   height: 45px;
   background-size: 55%;
+  object-position: margin-bottom;
 }
 
 .carousel-control-prev:hover .carousel-control-prev-icon,

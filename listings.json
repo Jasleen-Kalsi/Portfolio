@@ -1,9 +1,10 @@
 [
   {
-    "listing": "/posters.html",
+    "listing": "/index.html",
     "items": [
-      "/posters/Violet Germination/index.html",
-      "/posters/Soil Fungus/index.html"
+      "/projects/burns/index.html",
+      "/projects/BoxT/index.html",
+      "/projects/Turtles/index.html"
     ]
   },
   {
